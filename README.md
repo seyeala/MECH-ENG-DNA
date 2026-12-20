@@ -2,6 +2,9 @@
 
 **Current development status:** see [V2_CORRECTIVE_AUDIT.md](V2_CORRECTIVE_AUDIT.md). The inherited active design and reports are v1 evidence; candidate v2 geometry is not activated or released.
 
+
+**DNA Level 1:** [Constitution, implementation traceability and formal mathematical research model](DNA_LEVEL1_TRACEABILITY_AND_FORMAL_MODEL.md) — all 19 constitutional principles, code/evidence mappings, limitations and the original research hypotheses. This is a development reference, not an engineering release or new acceptance baseline.
+
 # Beam wall mount — v2 development
 
 This project reconstructs the 400 mm purchased aluminum beam and two printed press-fit wall brackets from the conversation and the surviving v0 engineering report. The original v0 CAD, scripts and solver files were unavailable. **These are newly generated v1 artifacts, not recovered v0 files.** The source report and reconstruction record are retained in `evidence/`.
